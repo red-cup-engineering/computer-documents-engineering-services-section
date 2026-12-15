@@ -405,7 +405,7 @@ Reference other documents using bracket notation with the document ID:
 ```markdown
 The concept of differentiation is explored in [@proposing-relationing].
 
-Building on the Relational ∞-Topos Modality [@deriving-a-reflexive-infinity-topos],
+Building on the Obsmetrologia [@deriving-a-reflexive-infinity-topos],
 we can show...
 ```
 
