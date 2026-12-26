@@ -30,3 +30,7 @@
 	path = services/chart-specification-rendering-service
 	url = https://github.com/red-cup-engineering/chart-specification-rendering-service.git
 	branch = main
+[submodule "services/madr-engine"]
+	path = services/madr-engine
+	url = https://github.com/red-cup-engineering/madr-engine.git
+	branch = main
